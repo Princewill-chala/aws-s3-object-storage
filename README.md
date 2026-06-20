@@ -1,6 +1,9 @@
-# ☁️ AWS S3 Object Storage
+#  AWS S3 Object Storage
 
-> Replace `images/banner.png` with your custom banner.
+<p align="center">
+    <img src="screenshots/s3_banner.png" alt="Custom Banner" width="900">
+</p>
+
 
 ![AWS](https://img.shields.io/badge/AWS-S3-orange?logo=amazonaws)
 ![Cloud](https://img.shields.io/badge/Cloud-Storage-blue)
@@ -104,9 +107,8 @@ chala-s3-demo-bucket
 
 This bucket serves as the storage container for uploaded image objects.
 
-
 <p align="center">
-    <img src="screenshots/bucket.png" alt="Create Bucket" width="900">
+    <img src="screenshots/Bucket.png" alt="Create Bucket" width="900">
 </p>
 
 
@@ -120,7 +122,7 @@ AWS automatically blocks public access to new buckets to prevent accidental data
 
 
 <p align="center">
-    <img src="screenshots/bucket_settings.png" alt="Configure Bucket Settings" width="900">
+    <img src="screenshots/Bucket_settings.png" alt="Configure Bucket Settings" width="900">
 </p>
 
 ---
